@@ -24,7 +24,7 @@ export default function Home() {
       <div className="relative z-10 flex min-h-screen flex-col">
         {/* Header */}
         <header className="w-full px-6 py-8 md:px-12 lg:px-16 animate-fade-in">
-      <Image src={logo} alt=""/>
+      <Image src={logo} alt="" width={200} height={200} className="text-white bg-white px-8 py-2 rounded-lg "/>
         </header>
 
         {/* Main Content */}
